@@ -1,4 +1,4 @@
-Setting: 75%
-Plot: 60%
-Battle System: 10%
-Script: 0%
+Setting: 75%<br>
+Plot: 60%<br>
+Battle System: 10%<br>
+Script: 0%<br>
