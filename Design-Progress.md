@@ -1,3 +1,5 @@
+Updated as of 2/5/2016
+
 Setting: 90%<br>
 Plot: 60%<br>
 Battle System Design: 40%<br>
