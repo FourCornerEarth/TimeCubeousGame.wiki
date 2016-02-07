@@ -4,7 +4,7 @@
 
 ### At the moment:
 * [Work on game design](https://github.com/FourCornerEarth/TimeCubeousGame/wiki/Design-Progress).
-* TextBox Engine commenting and Search
+* [TextBox Engine commenting and Search](https://github.com/FourCornerEarth/TimeCubeousGame/wiki/Textbox-Engine-&-Search)
 * Implement working NPC base.
 * Implement name selection for the main character.
 * Generating random battles as a character walks around.
